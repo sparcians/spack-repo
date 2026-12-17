@@ -12,6 +12,14 @@ class Sparta(RapidJSONSparciansPackage):
 
     version("develop")
 
+    version("3.0.7", tag="map_v3.0.7", submodules=True)
+    version("3.0.6", tag="map_v3.0.6", submodules=True)
+    version("3.0.5", tag="map_v3.0.5", submodules=True)
+    version("3.0.4", tag="map_v3.0.4", submodules=True)
+    version("3.0.2", tag="map_v3.0.2", submodules=True)
+    version("3.0.1", tag="map_v3.0.1", submodules=True)
+    version("3.0.0", tag="map_v3.0.0", submodules=True)
+    version("2.2.6", tag="map_v2.2.6", submodules=True)
     version("2.2.5", tag="map_v2.2.5", submodules=True)
     version("2.2.4", tag="map_v2.2.4", submodules=True)
     version("2.2.3", tag="map_v2.2.3", submodules=True)
